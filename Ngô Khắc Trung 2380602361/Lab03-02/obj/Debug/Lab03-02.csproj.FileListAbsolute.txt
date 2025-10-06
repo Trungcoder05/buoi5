@@ -1,0 +1,32 @@
+D:\LAP\BaiTapTrenLopBuoi5\Lab03-02\bin\Debug\Lab03-02.exe.config
+D:\LAP\BaiTapTrenLopBuoi5\Lab03-02\bin\Debug\Lab03-02.exe
+D:\LAP\BaiTapTrenLopBuoi5\Lab03-02\bin\Debug\Lab03-02.pdb
+D:\LAP\BaiTapTrenLopBuoi5\Lab03-02\obj\Debug\Lab03-02.csproj.AssemblyReference.cache
+D:\LAP\BaiTapTrenLopBuoi5\Lab03-02\obj\Debug\Lab03_02.Form1.resources
+D:\LAP\BaiTapTrenLopBuoi5\Lab03-02\obj\Debug\Lab03_02.Properties.Resources.resources
+D:\LAP\BaiTapTrenLopBuoi5\Lab03-02\obj\Debug\Lab03-02.csproj.GenerateResource.cache
+D:\LAP\BaiTapTrenLopBuoi5\Lab03-02\obj\Debug\Lab03-02.csproj.CoreCompileInputs.cache
+D:\LAP\BaiTapTrenLopBuoi5\Lab03-02\obj\Debug\Lab03-02.exe
+D:\LAP\BaiTapTrenLopBuoi5\Lab03-02\obj\Debug\Lab03-02.pdb
+D:\LAP\BaiTapTrenLopBuoi5\Lab03-02\obj\Debug\Lab03-02.exe.config
+C:\Users\Administrator\Downloads\Ngô Khắc Trung 2380602361\Lab03-02\bin\Debug\Lab03-02.exe.config
+C:\Users\Administrator\Downloads\Ngô Khắc Trung 2380602361\Lab03-02\bin\Debug\Lab03-02.exe
+C:\Users\Administrator\Downloads\Ngô Khắc Trung 2380602361\Lab03-02\bin\Debug\Lab03-02.pdb
+C:\Users\Administrator\Downloads\Ngô Khắc Trung 2380602361\Lab03-02\obj\Debug\Lab03-02.csproj.AssemblyReference.cache
+C:\Users\Administrator\Downloads\Ngô Khắc Trung 2380602361\Lab03-02\obj\Debug\Lab03_02.Form1.resources
+C:\Users\Administrator\Downloads\Ngô Khắc Trung 2380602361\Lab03-02\obj\Debug\Lab03_02.Properties.Resources.resources
+C:\Users\Administrator\Downloads\Ngô Khắc Trung 2380602361\Lab03-02\obj\Debug\Lab03-02.csproj.GenerateResource.cache
+C:\Users\Administrator\Downloads\Ngô Khắc Trung 2380602361\Lab03-02\obj\Debug\Lab03-02.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\Downloads\Ngô Khắc Trung 2380602361\Lab03-02\obj\Debug\Lab03-02.exe
+C:\Users\Administrator\Downloads\Ngô Khắc Trung 2380602361\Lab03-02\obj\Debug\Lab03-02.pdb
+D:\download\Ngô Khắc Trung 2380602361\Ngô Khắc Trung 2380602361\Lab03-02\bin\Debug\Lab03-02.exe.config
+D:\download\Ngô Khắc Trung 2380602361\Ngô Khắc Trung 2380602361\Lab03-02\bin\Debug\Lab03-02.exe
+D:\download\Ngô Khắc Trung 2380602361\Ngô Khắc Trung 2380602361\Lab03-02\bin\Debug\Lab03-02.pdb
+D:\download\Ngô Khắc Trung 2380602361\Ngô Khắc Trung 2380602361\Lab03-02\obj\Debug\Lab03-02.csproj.AssemblyReference.cache
+D:\download\Ngô Khắc Trung 2380602361\Ngô Khắc Trung 2380602361\Lab03-02\obj\Debug\Lab03-02.exe.config
+D:\download\Ngô Khắc Trung 2380602361\Ngô Khắc Trung 2380602361\Lab03-02\obj\Debug\Lab03_02.Form1.resources
+D:\download\Ngô Khắc Trung 2380602361\Ngô Khắc Trung 2380602361\Lab03-02\obj\Debug\Lab03_02.Properties.Resources.resources
+D:\download\Ngô Khắc Trung 2380602361\Ngô Khắc Trung 2380602361\Lab03-02\obj\Debug\Lab03-02.csproj.GenerateResource.cache
+D:\download\Ngô Khắc Trung 2380602361\Ngô Khắc Trung 2380602361\Lab03-02\obj\Debug\Lab03-02.csproj.CoreCompileInputs.cache
+D:\download\Ngô Khắc Trung 2380602361\Ngô Khắc Trung 2380602361\Lab03-02\obj\Debug\Lab03-02.exe
+D:\download\Ngô Khắc Trung 2380602361\Ngô Khắc Trung 2380602361\Lab03-02\obj\Debug\Lab03-02.pdb
